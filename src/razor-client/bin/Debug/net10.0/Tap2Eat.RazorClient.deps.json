@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Tap2Eat.RazorClient/1.0.0": {
+        "runtime": {
+          "Tap2Eat.RazorClient.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Tap2Eat.RazorClient/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
